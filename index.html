@@ -1,16 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Website for Luton Fade Studio, a barber on High Street, email hello@lutonfade.co.uk, open Mon-Sat 9 to 6</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luton Fade Studio | Classic cuts and sharp fades</title>
+<meta name="description" content="Classic cuts and sharp fades">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Website for Luton Fade Studio, a barber on High Street, email hello@lutonfade.co.uk, open Mon-Sat 9 to 6</h1>
-  </header>
-  <main id="app"></main>
-  <script src="script.js"></script>
+<header class="site-header"><div class="container nav">
+<a class="brand" href="#top">Luton Fade Studio</a>
+<button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">&#9776;</button><nav id="nav-links" aria-label="Main"><a href="#services">Services</a><a href="#why">Why Us</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="container">
+<p class="eyebrow">Luton Fade Studio</p>
+<h1>Classic cuts and sharp fades</h1>
+<p class="lead">Expert barbers bring precision to every fade and cut on High Street.</p>
+<a class="btn" href="#contact">Book a visit</a>
+</div></section>
+<section id="services"><div class="container"><h2 class="section-title">Services</h2>
+<div class="grid">
+<article class="card"><h3>Classic Cut</h3><p>A tailored haircut for any style, crafted to suit your face and lifestyle.</p></article>
+<article class="card"><h3>Beard Trim</h3><p>Neat and precise beard shaping for a polished, professional look.</p></article>
+</div></div></section>
+<section id="why" class="band"><div class="container"><h2 class="section-title">Why Choose Us</h2>
+<div class="grid">
+<article class="card"><h3>Skilled barbers</h3><p>Each barber is trained in precision and modern fade techniques.</p></article>
+<article class="card"><h3>Fresh, clean environment</h3><p>A tidy space where comfort meets quality service.</p></article>
+<article class="card"><h3>Local expertise</h3><p>Deeply rooted in the community with a passion for great fades.</p></article>
+</div></div></section>
+<section id="about"><div class="container"><h2 class="section-title">About Us</h2>
+<p class="about-text">Located on High Street, Luton Fade Studio offers a trusted, personal barber experience for men who value quality and style.</p></div></section>
+<section id="contact" class="band"><div class="container"><h2 class="section-title">Get In Touch</h2>
+<div class="contact"><div><h3>Contact</h3><ul><li><span>Email:</span> <a href="mailto:hello@lutonfade.co.uk">hello@lutonfade.co.uk</a></li><li><span>Address:</span> High Street, Luton</li></ul><h3>Opening hours</h3><ul><li><span>Mon-Sat</span> 9am-6pm</li></ul></div><form id="contact-form" data-email="hello@lutonfade.co.uk"><h3>Send a message</h3><label>Name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Message<textarea name="message" required></textarea></label><button class="btn" type="submit">Send message</button></form></div></div></section>
+</main>
+<footer><div class="container">&copy; <span id="year"></span> Luton Fade Studio</div></footer>
+<script src="script.js"></script>
 </body>
 </html>

@@ -1,3 +1,49 @@
-* { box-sizing: border-box; margin: 0; padding: 0; }
-:root { --bg: #ffffff; --text: #1a1a1a; --accent: #2563eb; }
-body { font-family: system-ui, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+:root{--bg:#121212;--band:#1b1b1b;--card:#242424;--text:#f3efe6;--muted:#b9b2a1;--line:#3a3a3a;--accent:#d4af37;--accent-text:#121212;--header-bg:#0a0a0a;--header-text:#f3efe6;--hero-from:#0a0a0a;--hero-to:#2a2415;--hero-text:#f3efe6;--radius:4px;--font-head:Georgia, 'Times New Roman', serif;--font-body:system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{font-family:var(--font-body);background:var(--bg);color:var(--text);line-height:1.65}
+h1,h2,h3{font-family:var(--font-head);line-height:1.2}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.container{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+.site-header{position:sticky;top:0;z-index:10;background:var(--header-bg);color:var(--header-text);box-shadow:0 2px 12px rgba(0,0,0,.15)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem}
+.brand{font-family:var(--font-head);font-size:1.3rem;font-weight:700;text-decoration:none}
+#nav-links{display:flex;gap:1.6rem}
+#nav-links a{text-decoration:none;font-weight:500}
+#nav-links a:hover,.brand:hover{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:8px}
+.menu-toggle{display:none;background:none;border:1px solid currentColor;color:inherit;border-radius:6px;padding:.25rem .7rem;font-size:1.25rem;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--hero-from),var(--hero-to));color:var(--hero-text);padding:clamp(4rem,12vw,8rem) 0;text-align:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.85rem;margin-bottom:1rem;opacity:.9}
+.hero h1{font-size:clamp(2.1rem,6vw,3.7rem);max-width:24ch;margin:0 auto 1.1rem}
+.lead{font-size:clamp(1.05rem,2.4vw,1.3rem);max-width:60ch;margin:0 auto 2.2rem}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:.9rem 2rem;border-radius:var(--radius);font-weight:700;font-size:1rem;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+section{padding:clamp(3rem,8vw,5.5rem) 0}
+.band{background:var(--band)}
+.section-title{font-size:clamp(1.6rem,4vw,2.3rem);text-align:center}
+.section-title::after{content:"";display:block;width:3.2rem;height:3px;background:var(--accent);margin:.9rem auto 0}
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:2.6rem}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);padding:1.7rem;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.card h3{font-size:1.2rem;margin-bottom:.5rem}
+.card p{color:var(--muted)}
+.price{display:inline-block;margin-top:.9rem;font-weight:700}
+.about-text{max-width:68ch;margin:2rem auto 0;text-align:center;font-size:1.1rem;color:var(--muted)}
+.contact{display:grid;gap:2.5rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:2.6rem}
+.contact h3{margin-bottom:1rem}
+.contact ul{list-style:none}
+.contact ul+h3{margin-top:2rem}
+.contact li{padding:.45rem 0;border-bottom:1px solid var(--line)}
+.contact li span{color:var(--muted)}
+form{display:grid;gap:1rem}
+label{display:grid;gap:.35rem;font-weight:600}
+input,textarea{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.7rem .9rem;width:100%}
+textarea{min-height:7rem;resize:vertical}
+footer{padding:2rem 0;text-align:center;color:var(--muted);border-top:1px solid var(--line)}
+@media (max-width:720px){
+.menu-toggle{display:block}
+#nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--header-bg);padding:.4rem 1.25rem 1rem;box-shadow:0 8px 12px rgba(0,0,0,.15)}
+#nav-links.open{display:flex}
+#nav-links a{padding:.75rem 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
