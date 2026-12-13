@@ -1,4 +1,4 @@
-# Sharp Cuts
+# Luton Fade Studio
 
 ## Goal
 website for Luton Fade Studio, a barber on High Street, email hello@lutonfade.co.uk, open Mon-Sat 9 to 6
