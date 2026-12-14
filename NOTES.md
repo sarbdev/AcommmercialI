@@ -4,12 +4,11 @@
 website for Luton Fade Studio, a barber on High Street, email hello@lutonfade.co.uk, open Mon-Sat 9 to 6
 
 ## Files
-- index.html: page (built from the site kit)
-- style.css: theme "dark-gold"
-- script.js: menu, contact form, footer year
+- site.spec: the site's content. Edit this (or ask MUBO) and rebuild
+- index.html, style.css, script.js: GENERATED from site.spec; hand edits are overwritten on the next build
 
 ## Done
-- Built the site: sections services, why, about, theme dark-gold
+- Sections: services, pricing, why, about, faq; theme dark-gold
 
 ## Next
 - All wording is AI-drafted sample copy: check every claim and replace it with real details
